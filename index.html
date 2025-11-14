@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Poultry Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Manrope', 'sans-serif'],
+            },
+            colors: {
+              'brand-accent': '#F97316',        // Orange 500
+              'brand-accent-light': '#FFF7ED',   // Orange 50 (for backgrounds)
+              'brand-bg': '#FEFBF6',            // Very light soil/cream
+              'brand-surface': '#FFFFFF',         // Soft cream/off-white
+              'brand-text-strong': '#422006',    // Dark Brown
+              'brand-text-soft': '#A16207',      // Lighter Brown / Dark Yellow 700
+              'brand-icon': '#B45309',          // Amber 700
+
+              'status-excellent': '#D97706', // Amber 600
+              'status-good': '#F59E0B',      // Amber 500
+              'status-watch': '#DC2626',     // Red 600
+              
+              'danger': '#DC2626',
+              'danger-bg': 'rgba(220, 38, 38, 0.1)',
+              'success': '#D97706', // Amber 600
+              'success-bg': 'rgba(217, 119, 6, 0.1)',
+              'info': '#78350F', // Brown 800
+              'info-bg': 'rgba(120, 53, 15, 0.1)',
+            },
+            borderRadius: {
+              '2xl': '1rem',
+              '3xl': '1.5rem',
+              '4xl': '2rem',
+            },
+            boxShadow: {
+              'farm': '0 10px 15px -3px rgba(66, 32, 6, 0.05), 0 4px 6px -2px rgba(66, 32, 6, 0.05)',
+              'farm-inner': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.06)',
+              'subtle': '0 4px 12px 0 rgba(66, 32, 6, 0.05)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      :root {
+        --accent: #F97316;
+        --soil: #422006;
+        --bg: #FEFBF6;
+        --card: #FFFFFF;
+      }
+      * {
+        overscroll-behavior-x: contain;
+      }
+      /* Hide scrollbars for a cleaner look */
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent; /* make scrollbar transparent */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "idb": "https://aistudiocdn.com/idb@^8.0.3",
+    "lottie-react": "https://aistudiocdn.com/lottie-react@^2.4.1",
+    "js-base64": "https://aistudiocdn.com/js-base64@^3.7.8"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

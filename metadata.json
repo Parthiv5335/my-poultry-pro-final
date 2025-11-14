@@ -1,0 +1,5 @@
+{
+  "name": "Copy of My Poultry Pro2",
+  "description": "A comprehensive poultry farm management application to track batches, daily records, feed purchases, and calculate growth constants. Includes local data storage and encrypted backups.",
+  "requestFramePermissions": []
+}
